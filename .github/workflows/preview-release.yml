@@ -4,10 +4,10 @@ on: # yamllint disable-line rule:truthy
     # eslint-disable-next-line yml/no-empty-mapping-value
     pull_request: # yamllint disable-line rule:empty-values
     push:
+        # Branches with a pull request are covered by the event above. Running both for one
+        # commit publishes it twice, and pkg.pr.new rejects the second with a 409.
         branches:
-            - "**"
-        tags:
-            - "!**"
+            - "main"
 
 permissions:
     contents: "read" # to fetch code (actions/checkout)

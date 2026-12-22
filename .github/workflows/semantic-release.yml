@@ -15,6 +15,10 @@ on: # yamllint disable-line rule:truthy
 permissions:
     contents: "read" # for checkout
 
+concurrency:
+    group: "${{ github.workflow }}-${{ github.ref }}"
+    cancel-in-progress: false
+
 jobs:
     build:
         name: "Build Package"
@@ -36,6 +40,7 @@ jobs:
                   wait-interval: 60 # seconds
                   running-workflow-name: "Build Package" # wait for all other checks to complete
                   allowed-conclusions: "success,neutral,skipped" # all other checks must pass, being skipped or cancelled is not sufficient
+                  ignore-checks: "lock-closed / lock-closed" # housekeeping bots, not tests
 
             - name: "Git checkout"
               uses: "actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1" # v7.0.1
