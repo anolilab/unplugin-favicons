@@ -1,5 +1,5 @@
 import { readable } from "svelte/store";
-import { browser } from "$app/environment";
+import { browser } from "$app/env";
 
 const reduced_motion_query = "(prefers-reduced-motion: reduce)";
 

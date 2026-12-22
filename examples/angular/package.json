@@ -2,6 +2,9 @@
     "name": "unplugin-favicons-angular-example",
     "private": true,
     "type": "module",
+    "engines": {
+        "node": "^22.23.4 || ^24.15.0 || >=26.0.0"
+    },
     "scripts": {
         "build": "ng build",
         "ng": "ng",
