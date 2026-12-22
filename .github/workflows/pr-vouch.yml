@@ -24,6 +24,6 @@ jobs:
             contents: "read"
             issues: "write" # to create the labels
             pull-requests: "write" # to apply them
-        uses: "anolilab/workflows/.github/workflows/vouch.yml@fb7a881926480723026a1deaa587ceaaaee7bf12" # v24.2.0
+        uses: "anolilab/workflows/.github/workflows/vouch.yml@24c7a0fcf8d2b5c679592b083229f6abf2fda0e0" # v26.1.0
         with:
             target-repo: "anolilab/unplugin-favicons"

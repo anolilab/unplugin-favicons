@@ -1,6 +1,7 @@
 import Module from "node:module";
 
 import type { Compilation as RspackCompilation } from "@rspack/core";
+// eslint-disable-next-line e18e/ban-dependencies -- type of the third-party plugin we integrate with
 import type HtmlWebpackPlugin from "html-webpack-plugin";
 import type { Compilation as WebpackCompilation } from "webpack";
 

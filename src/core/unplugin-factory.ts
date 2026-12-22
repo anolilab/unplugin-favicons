@@ -3,7 +3,7 @@ import { join } from "node:path";
 import type { Compilation as RspackCompilation } from "@rspack/core";
 import { colorize } from "consola/utils";
 import type { FaviconResponse } from "favicons";
-import MagicString from "magic-string";
+import { MagicString } from "magic-string";
 // eslint-disable-next-line e18e/ban-dependencies -- migrating to mrmime is tracked separately
 import mime from "mime/lite";
 import { findStaticImports, parseStaticImport } from "mlly";
