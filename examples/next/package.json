@@ -3,23 +3,23 @@
     "private": true,
     "type": "module",
     "scripts": {
-        "build": "next build",
-        "dev": "next dev",
+        "build": "next build --webpack",
+        "dev": "next dev --webpack",
         "lint": "next lint",
         "start": "next start"
     },
     "dependencies": {
-        "next": "15.1.1",
-        "react": "^19.0.0",
-        "react-dom": "^19.0.0"
+        "next": "16.5.3",
+        "react": "^19.3.1",
+        "react-dom": "^19.3.1"
     },
     "devDependencies": {
         "@anolilab/unplugin-favicons": "workspace:*",
-        "@types/node": "^22",
-        "@types/react": "^19.0.1",
-        "@types/react-dom": "^19.0.2",
-        "eslint": "9.17.0",
-        "eslint-config-next": "15.1.1",
-        "typescript": "^5.7.2"
+        "@types/node": "^26.6.12",
+        "@types/react": "^19.3.4",
+        "@types/react-dom": "^19.3.0",
+        "eslint": "10.17.0",
+        "eslint-config-next": "16.5.3",
+        "typescript": "^6.0.3"
     }
 }

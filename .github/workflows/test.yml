@@ -9,7 +9,7 @@ jobs:
     test:
         permissions:
             contents: "read"
-        uses: "anolilab/workflows/.github/workflows/test.yml@5b340a228896b01f6d2b6f3bf3b574caed9ee89b" # v15.3.1
+        uses: "anolilab/workflows/.github/workflows/test.yml@24c7a0fcf8d2b5c679592b083229f6abf2fda0e0" # v26.1.0
         with:
             node_versions: "[\"22\", \"24\"]"
             os_matrix: "[\"ubuntu-latest\"]"

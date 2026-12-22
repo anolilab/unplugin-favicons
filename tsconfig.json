@@ -1,7 +1,7 @@
 {
     "$schema": "https://json.schemastore.org/tsconfig",
-    "extends": ["@tsconfig/strictest/tsconfig", "@tsconfig/node18/tsconfig", "@tsconfig/esm/tsconfig"],
-    "display": "Node 18",
+    "extends": ["@tsconfig/strictest/tsconfig", "@tsconfig/node22/tsconfig", "@tsconfig/esm/tsconfig"],
+    "display": "Node 22",
     "compilerOptions": {
         "types": ["vite/client", "node"],
         "exactOptionalPropertyTypes": false,

@@ -6,8 +6,13 @@ on: # yamllint disable-line rule:truthy
             - "closed"
     workflow_dispatch: # yamllint disable-line rule:empty-values
 
+permissions: {}
+
 jobs:
     cleanup-branch-cache:
-        uses: "anolilab/workflows/.github/workflows/cleanup-branch-cache.yml@1641a17797e6e1dc3eaf9b462c3c0dae91ab071d" # v20.2.12
+        permissions:
+            actions: "write" # to delete the caches of the closed branch
+            contents: "read"
+        uses: "anolilab/workflows/.github/workflows/cleanup-branch-cache.yml@24c7a0fcf8d2b5c679592b083229f6abf2fda0e0" # v26.1.0
         with:
             target-repo: "anolilab/unplugin-favicons"

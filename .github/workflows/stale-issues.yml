@@ -4,8 +4,14 @@ on: # yamllint disable-line rule:truthy
     schedule:
         - cron: "0 0 * * *"
 
+permissions: {}
+
 jobs:
     stale-issues:
-        uses: "anolilab/workflows/.github/workflows/stale-issues.yml@1641a17797e6e1dc3eaf9b462c3c0dae91ab071d" # v20.2.12
+        permissions:
+            contents: "read"
+            issues: "write"
+            pull-requests: "write"
+        uses: "anolilab/workflows/.github/workflows/stale-issues.yml@24c7a0fcf8d2b5c679592b083229f6abf2fda0e0" # v26.1.0
         with:
             target-repo: "anolilab/unplugin-favicons"
