@@ -200,8 +200,8 @@
         "webpack": "^5.114.1"
     },
     "peerDependencies": {
-        "@nuxt/kit": "^4.6.1",
-        "@nuxt/schema": "^4.6.1",
+        "@nuxt/kit": "^4.7.1",
+        "@nuxt/schema": "^4.7.1",
         "@rspack/cli": "^1.7.12 || ^2.0.0",
         "esbuild": "*",
         "favicons": "^7.3.1",
