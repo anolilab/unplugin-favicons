@@ -192,7 +192,7 @@
         "semantic-release": "^26.0.3",
         "sort-package-json": "^4.2.1",
         "taze": "^21.3.0",
-        "textlint": "^16.1.4",
+        "textlint": "^16.2.0",
         "type-fest": "^6.0.3",
         "typescript": "^6.0.3",
         "vite": "^8.4.4",
