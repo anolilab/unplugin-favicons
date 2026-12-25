@@ -154,7 +154,7 @@
         "@sveltejs/kit": "^3.5.3",
         "@total-typescript/ts-reset": "^0.6.1",
         "@tsconfig/esm": "^1.0.5",
-        "@tsconfig/node22": "^22.0.8",
+        "@tsconfig/node24": "^24.0.0",
         "@tsconfig/strictest": "^2.0.9",
         "@types/cacache": "^20.0.1",
         "@types/node": "26.6.12",
