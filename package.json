@@ -137,7 +137,7 @@
     },
     "devDependencies": {
         "@anolilab/commitlint-config": "^11.0.0",
-        "@anolilab/eslint-config": "^27.0.10",
+        "@anolilab/eslint-config": "^28.1.5",
         "@anolilab/lint-staged-config": "^14.0.0",
         "@anolilab/prettier-config": "^11.0.0",
         "@anolilab/semantic-release-preset": "^13.4.43",
