@@ -187,7 +187,7 @@
         "publint": "^0.3.25",
         "read-pkg": "10.1.0",
         "rimraf": "^6.1.6",
-        "rollup": "^5.1.0",
+        "rollup": "^5.2.1",
         "secretlint": "15.1.0",
         "semantic-release": "^26.0.3",
         "sort-package-json": "^4.2.1",
