@@ -213,7 +213,7 @@ overrides:
   chrono-node@<2.2.4: ^2.10.3
   eslint-plugin-import-x@<4.20.4: ^4.20.4
   css-what@<8.1.0: ^8.1.0
-  glob@>=9.0.0 <14.0.6: ^14.0.9
+  glob@>=9.0.0 <14.0.6: ^15.0.20
   http-proxy-middleware@>=4.0.0 <4.2.2: ^4.2.2
   katex@<0.18.2: ^0.19.1
   minimatch@>=7.0.0 <11.0.8: ^11.0.31
@@ -9756,6 +9756,10 @@ packages:
     resolution: {integrity: sha512-b/6Wnp44YaDWEjgsUduPeOq2X/1/ZvhRpSOwKI5+QpCtLKGpCydMXuQDcmiqFOVosTOoI+g7vXwZrmpz9bU9Lw==}
     engines: {node: 18 || 20 || >=22}
 
+  glob@15.0.20:
+    resolution: {integrity: sha512-zbhDoU5polLwHCs+HMtGxj9JmcOtIu/hZu1nJ2l5HPpG/63m5/RN+hxbbrkQ482YYTgcOLiU0XL8tTuHACVrzQ==}
+    engines: {node: 20 || >=22}
+
   glob@15.0.9:
     resolution: {integrity: sha512-EhPyXcDQZ2vj4bNPJp4+W69z70+i0WgA5CwgQhvGfJ7liP7r2hFHBC3n9W6eS/dxWqOgvWLHDw26W/PO7LVsAA==}
     engines: {node: 20 || >=22}
@@ -12421,6 +12425,10 @@ packages:
 
   path-scurry@4.1.4:
     resolution: {integrity: sha512-BbWFe6YCp4XxBVXBsoZwkQWr+hvVJnfVQNIQ8uE1OqLklAdM2WMRtY4qrMQZHyLT7bQPrkoA4HZB7grXy9vCRw==}
+    engines: {node: 20 || >=22}
+
+  path-scurry@4.1.8:
+    resolution: {integrity: sha512-Mv6fY5Eyc8PaF4BzBYbAWaTzpcF8nEzFF9O6hRVuiPI7TdJg5HYVtqgkilP8HbGAHpfHzI5jtlaB8GDKFMAr3Q==}
     engines: {node: 20 || >=22}
 
   path-to-glob-pattern@2.0.1:
@@ -18432,7 +18440,7 @@ snapshots:
   '@npmcli/map-workspaces@3.0.6':
     dependencies:
       '@npmcli/name-from-folder': 2.0.0
-      glob: 14.0.9
+      glob: 15.0.20
       minimatch: 11.0.31
       read-package-json-fast: 3.0.2
 
@@ -18440,7 +18448,7 @@ snapshots:
     dependencies:
       '@npmcli/name-from-folder': 5.0.0
       '@npmcli/package-json': 8.0.1
-      glob: 14.0.9
+      glob: 15.0.20
       minimatch: 11.0.31
 
   '@npmcli/name-from-folder@2.0.0': {}
@@ -18450,7 +18458,7 @@ snapshots:
   '@npmcli/package-json@8.0.1':
     dependencies:
       '@npmcli/git': 8.0.0
-      glob: 14.0.9
+      glob: 15.0.20
       hosted-git-info: 10.1.1
       json-parse-even-better-errors: 6.0.0
       proc-log: 7.0.0
@@ -22875,7 +22883,7 @@ snapshots:
     dependencies:
       '@npmcli/fs': 6.0.0
       fs-minipass: 3.0.3
-      glob: 14.0.9
+      glob: 15.0.20
       lru-cache: 11.6.4
       minipass: 7.1.3
       minipass-collect: 2.0.1
@@ -25191,6 +25199,11 @@ snapshots:
       minimatch: 11.0.20
       minipass: 7.1.3
       path-scurry: 3.0.3
+
+  glob@15.0.20:
+    dependencies:
+      minimatch: 11.0.31
+      path-scurry: 4.1.8
 
   glob@15.0.9:
     dependencies:
@@ -28885,6 +28898,8 @@ snapshots:
 
   path-scurry@4.1.4: {}
 
+  path-scurry@4.1.8: {}
+
   path-to-glob-pattern@2.0.1: {}
 
   path-to-regexp@8.4.2: {}
@@ -30952,7 +30967,7 @@ snapshots:
       '@textlint/utils': 16.2.2
       debug: 4.4.3(supports-color@10.2.2)
       file-entry-cache: 10.1.4
-      glob: 14.0.9
+      glob: 15.0.20
       optionator: 0.9.4
       path-to-glob-pattern: 2.0.1
       zod: 4.6.7
