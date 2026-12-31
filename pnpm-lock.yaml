@@ -438,7 +438,7 @@ importers:
         specifier: ^21.4.0
         version: 21.4.0
       textlint:
-        specifier: ^16.2.3
+        specifier: ^16.2.4
         version: 16.2.5(supports-color@10.2.2)
       type-fest:
         specifier: ^6.0.3
