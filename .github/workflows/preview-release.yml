@@ -49,7 +49,7 @@ jobs:
 
             - name: "Setup resources and environment"
               id: "setup"
-              uses: "anolilab/workflows/step/setup@253eede9bf0602a89f9ad137fcaacf24c3853419" # v26.1.1
+              uses: "anolilab/workflows/step/setup@a6f8280e6147c74839df10d2cd9927312032cf47" # v26.1.2
               with:
                   enable-nx-cache: false
                   node-version: "22.x"
