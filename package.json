@@ -123,7 +123,7 @@
     },
     "dependencies": {
         "@visulima/find-cache-dir": "^4.0.0",
-        "@visulima/package": "^6.0.3",
+        "@visulima/package": "^6.0.6",
         "cacache": "^21.0.2",
         "consola": "3.4.2",
         "fast-json-stable-stringify": "^2.1.0",
@@ -160,7 +160,7 @@
         "@types/node": "26.6.12",
         "@types/parse-author": "^2.0.3",
         "@types/ssri": "^7.1.5",
-        "@visulima/packem": "^4.0.8",
+        "@visulima/packem": "^4.0.12",
         "@vitest/coverage-v8": "^5.1.2",
         "audit-ci": "^8.1.1",
         "caniuse-lite": "^1.0.30001835",
